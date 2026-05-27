@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* Premium Custom Theme Layer */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: #0d1117; /* Dark elegant GitHub-style fallback */
+  color: #c9d1d9;
+}
+
+h1, h2, h3, h4, h5, h6, .outfit-font {
+  font-family: 'Outfit', sans-serif;
+  letter-spacing: -0.01em;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0d1117;
+}
+::-webkit-scrollbar-thumb {
+  background: #21262d;
+  border-radius: 4px;
+  border: 2px solid #0d1117;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #30363d;
+}
+
+/* Custom Classes */
+.glass-navbar {
+  background: rgba(13, 17, 23, 0.85);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid #21262d;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.premium-card {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.premium-card:hover {
+  border-color: #58a6ff;
+  box-shadow: 0 6px 24px rgba(88, 166, 255, 0.15);
+}
+
+.btn-premium {
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-premium:hover {
+  transform: translateY(-1px);
+}
+
+.btn-premium:active {
+  transform: translateY(1px);
+}
+
+.glow-text {
+  text-shadow: 0 0 10px rgba(88, 166, 255, 0.4);
+}
+
+/* Status dots */
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.status-dot-open {
+  background-color: #f85149;
+  box-shadow: 0 0 8px #f85149;
+}
+
+.status-dot-progress {
+  background-color: #d29922;
+  box-shadow: 0 0 8px #d29922;
+}
+
+.status-dot-resolved {
+  background-color: #56d364;
+  box-shadow: 0 0 8px #56d364;
+}
