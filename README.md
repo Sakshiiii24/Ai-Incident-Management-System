@@ -1,91 +1,88 @@
-# 🎟️ AI Ticket Agent
+# 🚨 AI Incident Management System
 
-Welcome to **AI Ticket Agent**, your intelligent automation assistant for ticket management. This project leverages artificial intelligence to streamline support workflows, automate ticket triage, and deliver efficient responses—so your team can focus on what matters most.
+AI Incident Management System is a modern enterprise-grade support operations platform designed to streamline incident handling, intelligent ticket triage, SLA monitoring, and operational workflows through AI-assisted automation.
 
----
-
-## 🚀 Features
-
-- **🤖 AI-Powered Triage**  
-  Automatically categorize, prioritize, and assign tickets using machine learning.
-
-- **💬 Automated Replies**  
-  Suggest or send intelligent responses to reduce support turnaround time.
-
-- **🔗 Integrations**  
-  Connect effortlessly with popular ticketing platforms and messaging systems.
-
-- **⚙️ Custom Workflows**  
-  Configure automation rules to suit your organization’s needs.
-
-- **📊 Analytics Dashboard**  
-  Track ticket trends, response times, and agent performance with insightful metrics.
+Inspired by platforms like Jira Service Management and Zendesk, this system provides a premium SaaS-style experience for managing production incidents, support operations, and backend workflow coordination.
 
 ---
 
-## 🛠️ Getting Started
+# ✨ Features
 
-### Prerequisites
+## 🤖 AI-Assisted Ticket Triage
+Automatically analyze, categorize, prioritize, and route incidents using intelligent workflow automation.
 
-- [Node.js](https://nodejs.org/) (v18+ recommended)
-- [Bun](https://bun.sh/) (optional, for Bun users)
-- API credentials for your ticketing platform (if integrating)
+## 🎫 Incident & Ticket Management
+Create, track, assign, escalate, and resolve incidents through a structured operational workflow.
 
-### Installation
+## 📊 Analytics Dashboard
+Monitor operational KPIs, SLA performance, response metrics, ticket trends, and workload distribution through modern analytics dashboards.
+
+## ⚡ SLA & Priority Tracking
+Track ticket severity, escalation timelines, SLA breaches, and operational urgency with visual indicators and workflow states.
+
+## 👥 Resolver Assignment System
+Assign tickets to support engineers or operational teams with activity tracking and incident timelines.
+
+## 🔐 Authentication & Protected Routes
+Secure authentication system with role-aware routing and protected operational dashboards.
+
+## 🧠 AI-Powered Operational Insights
+Generate intelligent support recommendations and incident insights to improve workflow efficiency and response management.
+
+## 📱 Responsive Enterprise UI
+Modern SaaS-inspired responsive interface optimized for desktop and operational dashboard workflows.
+
+## 🛠️ Mock/Demo Mode Support
+Run the entire application without requiring MongoDB setup using intelligent in-memory mock operations mode.
+
+---
+
+# 🏗️ Tech Stack
+
+## Frontend
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- DaisyUI
+
+## Backend
+- Node.js
+- Express.js
+- MongoDB
+- JWT Authentication
+
+## AI & Automation
+- Google Gemini AI
+- Inngest Workflow Engine
+
+---
+
+# 🚀 Getting Started
+
+## Prerequisites
+
+- Node.js v18+
+- MongoDB (Optional for full backend mode)
+
+---
+
+# 📦 Installation
 
 ```bash
-# Clone the repository
-git clone https://github.com/surajit20107/Ai-Ticket-Agent.git
-cd AI-Ticket-Agent
+# Clone repository
+git clone https://github.com/your-username/Ai-Incident-Management-System.git
 
-# Install dependencies (choose one)
-bun install        # If you use Bun
-npm install        # If you use npm
-```
+# Move into project
+cd Ai-Incident-Management-System
 
-### Configuration
+# Install root dependencies
+npm install
 
-1. **Environment Variables:**  
-   Copy `.env.example` to `.env` and fill in your credentials.
+# Install frontend dependencies
+cd client
+npm install
 
-2. **Custom Rules & Integrations:**  
-   Adjust settings in the `config/` directory to fit your workflows.
-
----
-
-## ▶️ Usage
-
-Start the agent:
-
-```bash
-bun run start      # If you use Bun
-npm start          # If you use npm
-```
-
----
-
-## 🤝 Contributing
-
-We 💜 contributions!  
-Open issues or pull requests for features, bug fixes, or ideas.
-
----
-
-## 📄 License
-
-Licensed under the [MIT License](LICENSE).
-
----
-
-## 👤 Author
-
-- [surajit](https://github.com/surajit20107)
-
----
-
-## 🙌 Acknowledgments
-
-- Inspired by modern support automation systems.
-- Thanks to all contributors and open-source libraries.
-
----
+# Install backend dependencies
+cd ../server
+npm install
